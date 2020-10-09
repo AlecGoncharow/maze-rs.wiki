@@ -1,2 +1,1 @@
-Welcome to the maze-rs wiki!
-
+Welcome to the maze-rs wiki! This holds assets for now.
